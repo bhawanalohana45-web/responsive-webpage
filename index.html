@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+  <h1>Mega<span>Sale</span></h1>
+  <nav>
+    <a href="#index.html">Home</a>
+    <a href="#offers.html">Offers</a>
+    <a href="#contact.html">Contact</a>
+    
+  </nav>
+</header>
+    
+    
+        <section id="index.html" class ="hero">
+            <div class="  hero_content">
+                <h1> Mega sale 50% off </h1>
+                <p> shop your favourite product at amazing discount.</p>
+                <a href="#" class = "btn">shop now</a>
+            </div>
+        </section>
+
+<div class="page-title">
+  <h2>Mega Sale - 50% Off</h2>
+  <p>Shop your favourite products at amazing discounts. Limited time only!</p>
+</div>
+
+<div id="offers.html"class="products">
+
+  <div class="card">
+    <img src="sony_rf400_wireless_home_theater_over-ear_headphones_1_-_tejar.jpg" alt="Product 1" >
+    <div class="card-body">
+      <span class="badge">50% OFF</span>
+      <h3>Wireless Headphones</h3>
+      <p>Noise-cancelling, 20-hour battery life, comfortable over-ear design.</p>
+      <div class="price">
+        <span class="old">Rs. 4,000</span>
+        <span class="new">Rs. 2,000</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="71zzRKbCi6L._AC_UF1000,1000_QL80_.jpg" alt="Product 2">
+    <div class="card-body">
+      <span class="badge">50% OFF</span>
+      <h3>Smart Watch</h3>
+      <p>Track fitness, calls, and notifications right from your wrist.</p>
+      <div class="price">
+        <span class="old">Rs. 6,500</span>
+        <span class="new">Rs. 3,250</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="Xiaomi_Bluetooth_Speaker_Essential_black.webp" alt="Product 3">
+    <div class="card-body">
+      <span class="badge">50% OFF</span>
+      <h3>Bluetooth Speaker</h3>
+      <p>Compact, powerful sound, water-resistant for outdoor use.</p>
+      <div class="price">
+        <span class="old">Rs. 3,200</span>
+        <span class="new">Rs. 1,600</span>
+      </div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>
+
+<div class="page-title">
+  <h2>Get In Touch</h2>
+  <p>Have a question about an order or product? Reach out to us anytime.</p>
+</div>
+
+<div id="contact.html"class="contact-wrap">
+
+  <div class="info">
+    <h3>Contact Information</h3>
+    <p><strong>Address:</strong> Shop 12, Main Market, Karachi, Pakistan</p>
+    <p><strong>Phone:</strong> +92 300 1234567</p>
+    <p><strong>Email:</strong> support@megasale.com</p>
+    <p><strong>Hours:</strong> Mon - Sat, 10:00 AM - 9:00 PM</p>
+  </div>
+
+  <div class="form-card">
+    <h3>Send a Message</h3>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+
+</div>
+<button class="top-btn" onclick="goHome()">↑</button>
+
+<script>
+function goHome() {
+    window.location.href = "index.html";
+}
+</script>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button class="top-btn" onclick="scrollTopPage()">↑</button>
+<script>
+const btn = document.querySelector(".top-btn");
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+});
+
+function scrollTopPage() {
+    let position = window.scrollY;
+
+    const interval = setInterval(() => {
+        if (position <= 0) {
+            clearInterval(interval);
+        } else {
+            position -= 30; // 
+            window.scrollTo(0, position);
+        }
+    }, 10);
+}
+</script>
+</script>
+</body>
+
+
+
+</body>
+</html>
